@@ -1,0 +1,15 @@
+Platform Engineer - Lumen Health
+Location: Pune, India
+Work mode: Hybrid (3 days in office)
+
+We are a health-tech company moving our services to a modern cloud platform.
+
+Requirements
+- 7+ years of experience in software or platform engineering
+- Must have: Python, Kubernetes, AWS, Terraform, Docker
+- Nice to have: GitHub Actions, PostgreSQL
+
+Responsibilities
+- Run our Kubernetes clusters on AWS
+- Write Terraform for all infrastructure
+- Build CI/CD pipelines for 20 product teams

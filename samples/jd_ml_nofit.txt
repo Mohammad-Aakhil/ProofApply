@@ -1,0 +1,12 @@
+Staff Machine Learning Engineer - Orbital Robotics
+Location: San Francisco, USA
+Work mode: Onsite (5 days a week)
+
+Orbital Robotics trains perception models for warehouse robots.
+
+Requirements
+- 10+ years of experience, including 5 years in deep learning
+- Must have: Python, PyTorch, CUDA, Computer Vision
+- Nice to have: Kubernetes, C++
+
+You will lead a team of 6 research engineers.

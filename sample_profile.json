@@ -1,0 +1,106 @@
+{
+  "name": "Asha Verma",
+  "headline": "Backend engineer who builds reliable Python APIs and data pipelines",
+  "summary": "Backend engineer with 5 years of experience building Python APIs, data pipelines and internal tools.",
+  "years_experience": 5,
+  "location": "Pune, India",
+  "work_modes": ["remote", "hybrid"],
+  "willing_to_relocate": false,
+  "skills": [
+    "Python", "FastAPI", "Django", "PostgreSQL", "Redis", "Celery", "Docker",
+    "AWS", "React", "TypeScript", "SQL", "REST APIs", "pytest", "GitHub Actions",
+    "Airflow", "Pandas", "Elasticsearch", "LangChain", "RAG", "Linux"
+  ],
+  "work_items": [
+    {
+      "id": "W01",
+      "title": "Order API rewrite",
+      "company": "CartNest",
+      "role": "Backend Engineer",
+      "period": "2023-2025",
+      "text": "Rewrote the order service from Django to FastAPI with async PostgreSQL access. p95 latency dropped from 800 ms to 240 ms for 2 million requests a day.",
+      "skills": ["FastAPI", "Python", "PostgreSQL", "Django", "REST APIs"]
+    },
+    {
+      "id": "W02",
+      "title": "Background jobs with Celery",
+      "company": "CartNest",
+      "role": "Backend Engineer",
+      "period": "2023-2025",
+      "text": "Moved invoice and email sending to Celery workers backed by Redis. Checkout time fell by 35% and failed emails went from about 120 a week to 9.",
+      "skills": ["Celery", "Redis", "Python"]
+    },
+    {
+      "id": "W03",
+      "title": "CI pipeline",
+      "company": "CartNest",
+      "role": "Backend Engineer",
+      "period": "2023-2025",
+      "text": "Built a GitHub Actions pipeline that runs pytest and builds Docker images on every pull request. Release time went from 2 hours to 15 minutes.",
+      "skills": ["GitHub Actions", "pytest", "Docker"]
+    },
+    {
+      "id": "W04",
+      "title": "Sales data pipeline",
+      "company": "Brightleaf Retail",
+      "role": "Software Engineer",
+      "period": "2021-2023",
+      "text": "Wrote Airflow DAGs that load daily sales from 40 stores into PostgreSQL using SQL and Pandas. Reports that took 3 days by hand now run every morning.",
+      "skills": ["Airflow", "SQL", "Pandas", "PostgreSQL", "Python"]
+    },
+    {
+      "id": "W05",
+      "title": "Product search",
+      "company": "Brightleaf Retail",
+      "role": "Software Engineer",
+      "period": "2021-2023",
+      "text": "Added Elasticsearch product search with typo tolerance for a catalog of 50,000 items. Search clicks rose by 18%.",
+      "skills": ["Elasticsearch", "Python", "REST APIs"]
+    },
+    {
+      "id": "W06",
+      "title": "AWS deployment",
+      "company": "Brightleaf Retail",
+      "role": "Software Engineer",
+      "period": "2021-2023",
+      "text": "Moved three services from a single VM to AWS ECS with Docker. Monthly hosting cost went down by 22% and deploys no longer needed downtime.",
+      "skills": ["AWS", "Docker", "Linux"]
+    },
+    {
+      "id": "W07",
+      "title": "Support dashboard",
+      "company": "Brightleaf Retail",
+      "role": "Software Engineer",
+      "period": "2021-2023",
+      "text": "Built a React and TypeScript dashboard for the support team on top of a Django REST API. It replaced 4 spreadsheets used by 25 agents.",
+      "skills": ["React", "TypeScript", "Django", "REST APIs"]
+    },
+    {
+      "id": "W08",
+      "title": "Document Q&A bot",
+      "company": "Side project",
+      "role": "Solo developer",
+      "period": "2024",
+      "text": "Built a RAG chatbot with LangChain that answers questions over 300 internal PDF pages. It cites the source page for every answer.",
+      "skills": ["LangChain", "RAG", "Python"]
+    },
+    {
+      "id": "W09",
+      "title": "Caching layer",
+      "company": "CartNest",
+      "role": "Backend Engineer",
+      "period": "2023-2025",
+      "text": "Added Redis caching to the product catalog API. Database load fell by 60% during sales.",
+      "skills": ["Redis", "Python", "REST APIs"]
+    },
+    {
+      "id": "W10",
+      "title": "Mentoring",
+      "company": "CartNest",
+      "role": "Backend Engineer",
+      "period": "2023-2025",
+      "text": "Mentored 2 junior engineers through code reviews and weekly pairing sessions.",
+      "skills": ["Code review", "Mentoring"]
+    }
+  ]
+}

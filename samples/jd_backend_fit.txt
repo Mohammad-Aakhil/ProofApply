@@ -1,0 +1,16 @@
+Senior Backend Engineer - Northwind Analytics
+Location: Remote (India)
+Work mode: Remote
+
+About the role
+Northwind Analytics builds reporting tools for logistics companies. You will own our Python APIs and help us scale them.
+
+Requirements
+- 4+ years of backend experience
+- Must have: Python, FastAPI, PostgreSQL, Redis, Docker
+- Nice to have: AWS, Kafka
+
+What you will do
+- Design and ship REST APIs used by 300 customers
+- Keep p95 latency low as traffic grows
+- Review code and help junior engineers grow

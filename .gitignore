@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+*.db
+*.db-*
+*.log
+my_profile.json
+output/
+
+# local data: checkpoints, history db, cached embedding model
+data/
+
+# private notes, kept on this machine only
+docs/INTERVIEW-QUESTIONS.md
+BUILD-STATUS.md
+PLAN.md
